@@ -140,4 +140,3 @@ We used a HackRF, a common RTL-SDR dongle and the more expensive NI USRP.
 | HackRF  | 43.34% | 99.27% |
 | RTL-SDR |  5.57% | 86.68% |
 | USRP    | 47.22% | 95.40% |
-
