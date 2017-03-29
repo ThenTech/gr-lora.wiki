@@ -1,5 +1,5 @@
 
-***Note that these tests were conducted in a controlled environment (e.g. a lab) and results may vary in an actual use case***
+***Note that these tests were conducted in a controlled environment (i.e. a lab) and results may vary in an actual use case***
 
 The following data packets were transmitted with a [Microchip RN2483](http://www.microchip.com/wwwproducts/en/RN2483) device and then captured with a receiver.
 We used a HackRF, a common RTL-SDR dongle and the more expensive NI USRP.
