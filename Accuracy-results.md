@@ -1,21 +1,26 @@
-Accuracy tests
-==============
-***Note that these tests were conducted in a controlled environment (e.g. a lab) and results may differ in an actual use case***
 
-| Test set | Data                              |
-| :------: | :-------------------------------- |
-|     0    | [u'01 23 45 67 89 ab cd ef'] * 10 |
-|     1    | [u'11 11 11']                * 1  |
-|     2    | [u'11 11 11']                * 5  |
-|     3    | [u'aa aa aa aa']             * 3  |
-|     4    | [u'ff ff ff ff']             * 1  |
-|     5    | [u'ff ff ff ff']             * 10 |
-|     6    | [u'55 55 55 55']             * 3  |
-|     7    | [u'55 55 55 55']             * 10 |
-|     8    | [u'88 88 88 88']             * 1  |
-|     9    | [u'88 88 88 88']             * 5  |
-|    10    | [u'88 88 88 88']             * 10 |
+***Note that these tests were conducted in a controlled environment (e.g. a lab) and results may vary in an actual use case***
 
+The following data packets were transmitted with a [Microchip RN2483](http://www.microchip.com/wwwproducts/en/RN2483) device and then captured with a receiver.
+We used a HackRF, a common RTL-SDR dongle and the more expensive NI USRP.
+
+| Test set | Data                                |
+| :------: | :---------------------------------- |
+|     0    | `[u'01 23 45 67 89 ab cd ef'] * 10` |
+|     1    | `[u'11 11 11']                *  1` |
+|     2    | `[u'11 11 11']                *  5` |
+|     3    | `[u'aa aa aa aa']             *  3` |
+|     4    | `[u'ff ff ff ff']             *  1` |
+|     5    | `[u'ff ff ff ff']             * 10` |
+|     6    | `[u'55 55 55 55']             *  3` |
+|     7    | `[u'55 55 55 55']             * 10` |
+|     8    | `[u'88 88 88 88']             *  1` |
+|     9    | `[u'88 88 88 88']             *  5` |
+|    10    | `[u'88 88 88 88']             * 10` |
+
+## Results
+
+> Legend: `passed/total ~ synced`
 
 | Test set  0 | HackRF     | RTL-SDR    | USRP       |
 |:------------|:----------:|:----------:|:----------:|
