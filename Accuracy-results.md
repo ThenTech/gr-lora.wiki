@@ -4,6 +4,8 @@
 The following data packets were transmitted with a [Microchip RN2483](http://www.microchip.com/wwwproducts/en/RN2483) device and then captured with a receiver.
 We used a HackRF, a common RTL-SDR dongle and the more expensive NI USRP.
 
+**Please note that the SF 6 setting wraps around to SF 12 on the RN2483 transmitter.**
+
 | Test set | Data                                |
 | :------: | :---------------------------------- |
 |     0    | `[u'01 23 45 67 89 ab cd ef'] * 10` |
